@@ -72,3 +72,22 @@ Manufacturing-Operations-Quality-Analytics/
 ├── 05_advanced_analysis.sql
 ├── 06_views.sql
 └── README.md
+## Business Insights & Recommendations
+
+Based on the initial sample dataset:
+
+### Key Insights
+
+1. Milling Machine C recorded the highest production volume (1,300 units) and the highest defect rate (5.38%).
+2. Lathe Machine B recorded the lowest defect rate (2.80%).
+3. The overall defect rate across all production orders was 4.08%.
+4. The analysis highlights differences in production quality across machines.
+
+### Recommendations
+
+- Investigate the causes of the higher defect rate on Milling Machine C.
+- Review machine maintenance and operating conditions.
+- Study the practices followed on machines with lower defect rates.
+- Monitor defect rates regularly to identify quality issues early.
+
+*Note: These findings are based on a small illustrative dataset of 10 production orders. Further data would be required before making operational decisions.*
